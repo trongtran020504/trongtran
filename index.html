@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trần Bình Trọng - Portfolio</title>
+    <link rel="stylesheet" href="css/btap28.css">
+    <style>
+        /* CSS cho avatar trong header */
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: #f5f5f5; /* nền header */
+        }
+
+        header .avatar {
+            width: 150px;       /* kích thước ảnh */
+            height: 150px;
+            border-radius: 50%; /* viền tròn */
+            object-fit: cover;  /* cắt ảnh vừa khung */
+            margin-bottom: 20px;
+            border: 3px solid #0077cc; /* viền màu xanh */
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background-color: #0077cc;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        .project {
+            background-color: #e0e0e0;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="about.html">Giới thiệu</a>
+        <a href="contact.html">Liên hệ</a>
+    </nav>
+
+    <header>
+        <!-- Ảnh avatar -->
+        <img src="images/avatar.jpg" alt="Avatar Trần Bình Trọng" class="avatar">
+
+        <h1>Xin chào! Mình là Trần Bình Trọng</h1>
+        <p>Full-stack Developer tương lai</p>
+    </header>
+
+    <section>
+        <h2>Dự án nổi bật</h2>
+        <div class="project">Todo List JS</div>
+        <div class="project">Weather App</div>
+        <div class="project">Portfolio này :)</div>
+    </section>
+
+    <script src="js/btap28.js"></script>
+</body>
+</html>
